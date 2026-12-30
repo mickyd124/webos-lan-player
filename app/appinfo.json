@@ -1,0 +1,14 @@
+{
+  "id": "com.mickyd124.lanplayer",
+  "version": "1.0.0",
+  "vendor": "MickyD124",
+  "type": "web",
+  "main": "index.html",
+  "title": "LAN Player",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "uiRevision": 2,
+  "resolution": "1920x1080",
+  "requiredPermissions": [],
+  "requiredACG": []
+}

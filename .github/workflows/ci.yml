@@ -1,0 +1,30 @@
+name: Test and package webOS app
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node --check app/app.js && node tests/test-adapter.js && python tests/test_bridge.py
+      - run: npm install -g @webos-tools/cli@3.2.6
+      - run: sh tools/build.sh "${{ github.repository }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lan-player-ipk
+          path: |
+            dist/*.ipk
+            dist/*.manifest.json
+            repo.json
+            apps.json

@@ -1,0 +1,30 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "com.mickyd124.lanplayer",
+      "title": "LAN Player",
+      "iconUri": "https://raw.githubusercontent.com/mickyd124/webos-lan-player/main/app/largeIcon.png",
+      "manifest": {
+        "id": "com.mickyd124.lanplayer",
+        "version": "1.0.0",
+        "type": "web",
+        "title": "LAN Player",
+        "appDescription": "Browse and play videos shared by VLC on iOS or a local SMB/NAS bridge.",
+        "iconUri": "https://raw.githubusercontent.com/mickyd124/webos-lan-player/main/app/largeIcon.png",
+        "sourceUrl": "https://github.com/mickyd124/webos-lan-player",
+        "rootRequired": false,
+        "ipkUrl": "https://raw.githubusercontent.com/mickyd124/webos-lan-player/main/dist/com.mickyd124.lanplayer_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "079df356b67f8d45aec5b385e97480895b4368a39730ad7e68f2e5d0cb04c691"
+        },
+        "ipkSize": 10366
+      }
+    }
+  ]
+}
